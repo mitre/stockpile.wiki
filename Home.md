@@ -1,1 +1,1 @@
-Welcome, all our Stockpile documentation lives [here](https://github.com/mitre/caldera/wiki/Plugin:-stockpile)
+Welcome, view all our Stockpile documentation [here](https://github.com/mitre/caldera/wiki/Plugin:-stockpile)
